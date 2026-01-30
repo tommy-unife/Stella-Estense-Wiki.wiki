@@ -28,10 +28,9 @@ Nato a Bentivoglio il 19 aprile 2006, cresce sportivamente a Ferrara, avvicinand
 ## Carriera
 
 ### Settori giovanili
-Muove i primi passi nell’Atletico Ugo Costa, affinando marcatura, tempismo e intensità nei contrasti. Apprezzato per atteggiamento combattivo e costanza nella marcatura.
-
+Pasti muove i primi passi calcistici in contesti locali, maturando esperienza nell’Atletico Ugo Costa, dove affina marcatura, tempismo e intensità nei contrasti. Durante la formazione viene apprezzato per l’atteggiamento combattivo e la capacità di non mollare mai sull’uomo.
 ### Stella Estense
-Approda alla Stella Estense F.C., impiegato come difensore laterale o centrale, con compiti di marcatura, copertura e aggressione sull’avversario diretto.
+Approda alla Stella Estense F.C., entrando nel progetto sportivo del club ferrarese. Nel campionato di Calcio a 7 della Superlega Ferrara viene impiegato prevalentemente come difensore laterale o centrale, con compiti di marcatura, copertura e aggressione sull’avversario diretto. La sua generosità e il lavoro sporco lo rendono una pedina utile nell’equilibrio difensivo della squadra.
 
 ---
 
@@ -43,4 +42,5 @@ Pasti è un difensore grintoso, forte nell’uno contro uno e affidabile nei due
 
 ## Presenze e rendimento
 
-Contribuisce alla solidità difensiva con interventi, recuperi e spirito combattivo nel campionato di Calcio a 7.
+Con la Stella Estense contribuisce alla solidità difensiva con interventi, recuperi e spirito combattivo nel campionato di Calcio a 7.
+
