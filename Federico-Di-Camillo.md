@@ -4,6 +4,20 @@
 
 Tra i profili più giovani della rosa, si distingue per velocità, attenzione in marcatura e buon senso della posizione, caratteristiche che ne fanno un elemento affidabile nel reparto arretrato.
 
+| Federico Di Camillo |
+|:--:|
+| 🇮🇹 Italia |
+| **Nascita** |
+| 16 novembre 2007, Ferrara |
+| **Ruolo** |
+| Difensore |
+| **Squadra** |
+| [[Stella Estense Football Club]] |
+| **Altezza** |
+| 178 cm |
+| **Peso** |
+| 70 kg |
+
 ---
 
 ## Biografia
