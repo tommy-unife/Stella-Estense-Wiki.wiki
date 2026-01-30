@@ -1,5 +1,3 @@
-# Centro Sportivo Arginone
-
 Il **Centro Sportivo Arginone UISP** è un campo sportivo polivalente situato in Via Domenico Rambaldi 56, nella città di Ferrara (Emilia-Romagna).
 
 ---
