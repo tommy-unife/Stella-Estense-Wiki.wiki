@@ -49,7 +49,7 @@ Scopri i giocatori che compongono la Stella Estense:
 
 ## 🏆 Competizioni
 
-- [[Superlega Calcio Ferrara]]
+- [[Superlega Calcio Ferrara]], presidente [[Enrico Venturini]]
 - [[Campionato di Calcio a 7]]
 - [[Coppa Cempion Lig]]
 
