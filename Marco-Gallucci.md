@@ -3,7 +3,7 @@ Si distingue per fisicità, rapidità e aggressività positiva, risultando effic
 
 ---
 
-<img width="150" height="150" alt="image" src=![Immagine WhatsApp 2025-11-24 ore 12 37 16_ed7d8f99](https://github.com/user-attachments/assets/8fff7eae-ddf3-4b58-88af-b5b130a1e307)>
+<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/82910602-1de3-4966-bf02-cb4edb78a0c5" />
 
 ---
 
