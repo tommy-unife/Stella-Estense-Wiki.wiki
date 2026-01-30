@@ -2,6 +2,12 @@
 
 Attaccante tecnico e mobile, si distingue per capacità di inserimento, movimento senza palla e predisposizione al gol, risultando una risorsa importante nel reparto offensivo.
 
+---
+
+<img width="133" height="133" alt="image" src="https://github.com/user-attachments/assets/62f29446-868c-4fd6-b8ca-4791dabd9026" />
+
+---
+
 | Giacomo Serafini |
 |:--:|
 | 🇮🇹 Italia |
