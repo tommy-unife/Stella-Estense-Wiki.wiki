@@ -5,6 +5,26 @@ Ricopre anche il ruolo di direttore sportivo, contribuendo alla costruzione e ge
 
 ---
 
+<img width="153" height="153" alt="image" src="https://github.com/user-attachments/assets/0f1139c0-9552-405a-9313-9f8752681297" />
+
+---
+
+| Nicola Poletti |
+|:--:|
+| 🇮🇹 Italia |
+| **Nascita** |
+| 19 giugno 2006, Ferrara |
+| **Ruolo** |
+| Attaccante |
+| **Squadra** |
+| [[Stella Estense Football Club]] |
+| **Altezza** |
+| 175 cm |
+| **Peso** |
+| 70 kg |
+
+---
+
 ## Biografia
 
 Nato a Ferrara il 19 giugno 2006, cresce sportivamente nella provincia ferrarese.  
@@ -15,10 +35,11 @@ Si avvicina al calcio in giovane età, mostrando predisposizione per il gioco fi
 ## Carriera
 
 ### Settori giovanili
-Si forma nel CUS Ferrara, acquisendo basi tecniche e tattiche. Successivamente milita nel Frutteti, maturando esperienza sia in ruoli offensivi sia difensivi, ampliando la propria versatilità.
+Poletti si forma calcisticamente nel CUS Ferrara, dove acquisisce le basi tecniche e tattiche.
+Successivamente milita nel Frutteti, maturando esperienza sia in ruoli offensivi sia difensivi, ampliando così la propria versatilità. Durante la crescita viene apprezzato per spirito di sacrificio e presenza atletica.
 
 ### Stella Estense
-Nel 2025 è tra i fondatori della Stella Estense F.C., insieme a Tommaso Curti e Francesco Scaramelli.  
+Nel 2025 è tra i fondatori della Stella Estense F.C., insieme a Tommaso Curti e Francesco Scaramelli.
 All’interno del progetto ricopre un doppio ruolo: calciatore e direttore sportivo.
 Nel campionato di Calcio a 7 della Superlega Calcio Ferrara viene utilizzato come attaccante, per sfruttarne fisicità e presenza in area e portiere, in situazioni di emergenza o rotazione.
 Come dirigente segue la costruzione della rosa, i rapporti sportivi con la lega e l’organizzazione tecnica della squadra.
@@ -38,4 +59,5 @@ Oltre al campo, Poletti svolge il ruolo di direttore sportivo della Stella Esten
 
 ## Presenze e rendimento
 
-Contribuisce sia dal punto di vista atletico sia gestionale allo sviluppo del club nel campionato di Calcio a 7.
+Con la Stella Estense contribuisce sia dal punto di vista atletico sia gestionale allo sviluppo del club nel campionato di Calcio a 7.
+
