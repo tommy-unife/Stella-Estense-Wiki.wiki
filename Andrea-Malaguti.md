@@ -4,6 +4,20 @@
 
 Difensore moderno e tecnico, si distingue per agilità, velocità e capacità di partecipare alla costruzione del gioco, risultando efficace sia in fase difensiva sia nell’impostazione.
 
+| Andrea Malaguti |
+|:--:|
+| 🇮🇹 Italia |
+| **Nascita** |
+| 20 maggio 2006, Ferrara |
+| **Ruolo** |
+| Difensore |
+| **Squadra** |
+| [[Stella Estense Football Club]] |
+| **Altezza** |
+| 170 cm |
+| **Peso** |
+| 60 kg |
+
 ---
 
 ## Biografia
