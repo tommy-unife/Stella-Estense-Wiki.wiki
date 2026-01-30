@@ -2,6 +2,12 @@
 
 Figura centrale del progetto Stella Estense, unisce l’attività agonistica alla gestione societaria, distinguendosi per leadership, carisma e capacità organizzative.
 
+---
+
+<img width="142" height="142" alt="image" src="https://github.com/user-attachments/assets/7fcbd118-4204-4cfe-846f-7a906943d980" />
+
+---
+
 | Francesco Scaramelli |
 |:--:|
 | 🇮🇹 Italia |
