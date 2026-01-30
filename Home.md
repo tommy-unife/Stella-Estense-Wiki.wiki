@@ -43,7 +43,6 @@ Scopri i giocatori che compongono la Stella Estense:
 - [[Riccardo Bergonzoni]]
 - [[Riccardo Vincenzi]]
 - [[Sergio Pasti]]
-- [[Tommaso Curti]]
 
 ---
 
