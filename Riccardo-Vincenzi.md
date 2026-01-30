@@ -1,0 +1,33 @@
+# Riccardo Vincenzi
+
+**Riccardo Vincenzi** (Piacenza, 8 marzo 2006) è un calciatore italiano, attaccante della Stella Estense Football Club, società calcistica amatoriale con sede a Ferrara.  
+Si distingue per dribbling, velocità e pericolosità negli spazi aperti nel campionato di Calcio a 7 della Superlega Calcio Ferrara.
+
+---
+
+## Biografia
+
+Nato a Piacenza l’8 marzo 2006, cresce a Ferrara, avvicinandosi al calcio fin da giovane. Mostra presto qualità tecniche e rapidità, indirizzandosi verso un ruolo offensivo dinamico.
+
+---
+
+## Carriera
+
+### Settori giovanili
+Si forma nel CUS Ferrara, sviluppando tecnica individuale, controllo palla e attacco alla profondità. Successivamente veste la maglia del Frutteti, maturando esperienza competitiva e ampliando il bagaglio tattico.
+
+### Stella Estense
+Approda alla Stella Estense F.C., dove viene utilizzato come attaccante esterno o seconda punta, con compiti di strappo, dribbling e finalizzazione. La sua velocità permette di sfruttare transizioni rapide e spazi aperti.
+
+---
+
+## Caratteristiche tecniche
+Vincenzi è un attaccante tecnico, veloce, dotato di buon dribbling e rapido negli spazi, rendendolo molto pericoloso in campo aperto. Predilige l’uno contro uno e l’attacco diretto alla porta.
+Può essere impiegato come seconda punta, esterno offensivo o attaccante di movimento. È ideale in moduli che prevedono ripartenze rapide.
+
+
+---
+
+## Presenze e rendimento
+
+Contribuisce alla manovra offensiva con velocità, assist e finalizzazioni nel campionato di Calcio a 7.
