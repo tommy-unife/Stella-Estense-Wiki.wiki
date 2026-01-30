@@ -1,8 +1,30 @@
-# Andrea Campagnoli
+
 
 **Andrea Campagnoli** (Ferrara, 30 dicembre 2006) è un calciatore italiano, impiegabile come centrocampista o difensore, in forza alla [[Stella Estense Football Club]], società calcistica amatoriale con sede a Ferrara.
 
 Giocatore duttile e affidabile, si distingue per intelligenza tattica, ordine in campo e capacità di adattarsi a più ruoli, risultando una pedina importante nell’equilibrio della squadra.
+
+| ![Andrea Campagnoli](https://linkfoto.jpg) |
+|:--:|
+| **Andrea Campagnoli** |
+| 🇮🇹 Italia |
+| |
+| **Nascita** |
+| 30 dicembre 2006 |
+| Ferrara |
+| |
+| **Ruolo** |
+| Centrocampista |
+| |
+| **Squadra** |
+| [[Stella Estense Football Club]] |
+| |
+| **Altezza** |
+| 175 cm |
+| |
+| **Peso** |
+| 68 kg |
+
 
 ---
 
