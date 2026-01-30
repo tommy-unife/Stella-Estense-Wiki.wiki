@@ -1,6 +1,6 @@
 # Tommaso Curti
 
-**Tommaso Curti** (Trecenta, 1º febbraio 2006) è un dirigente sportivo, ex calciatore, artista e autore italiano, attuale Vicepresidente della Stella Estense.  
+**Tommaso Curti** (Trecenta, 1º febbraio 2006) è un dirigente sportivo, ex calciatore, artista e autore italiano, attuale Vicepresidente della [[Stella Estense Football Club]].  
 Parallelamente all’attività sportiva porta avanti un percorso artistico con lo pseudonimo di **Red destRouge**, pubblicando brani musicali dal 2018.
 
 ---
@@ -26,15 +26,15 @@ La carriera da calciatore si conclude nel 2025, anno in cui decide di concentrar
 
 ## Stella Estense F.C.
 
-L’idea della Stella Estense nasce da Tommaso Curti e Francesco Scaramelli negli anni precedenti alla fondazione ufficiale.  
-Nel 2025 il club viene costituito formalmente insieme a Nicola Poletti.
+L’idea della Stella Estense nasce da Tommaso Curti e [[Francesco Scaramelli]] negli anni precedenti alla fondazione ufficiale.  
+Nel 2025 il club viene costituito formalmente insieme a [[Nicola Poletti]].
 
 All’interno della società Curti ricopre il ruolo di Vicepresidente e responsabile delle public relations, occupandosi in particolare di:
 - gestione dell’immagine del club;
 - rapporti istituzionali;
 - contatti con sponsor e partner;
 - comunicazione con il tifo organizzato;
-- relazioni con il Comune di Ferrara, la Superlega e altre società sportive.
+- relazioni con il Comune di Ferrara, la [[Superlega Calcio Ferrara]] e altre società sportive.
 
 La Stella Estense viene concepita non solo come squadra, ma come progetto di aggregazione giovanile e culturale, con attenzione alla comunicazione, alla partecipazione del pubblico e alle collaborazioni esterne.
 
