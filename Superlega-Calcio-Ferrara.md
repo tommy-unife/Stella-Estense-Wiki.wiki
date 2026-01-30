@@ -6,6 +6,11 @@ L’attuale stagione rappresenta il sesto anno sportivo della storia della Super
 
 ---
 
+![WhatsApp Image 2026-01-30 at 18 01 05](https://github.com/user-attachments/assets/99d54057-9d3b-496c-a995-27fd22e6ca25)
+
+
+---
+
 ## Storia
 
 In origine la Superlega comprendeva il calcio amatori, oggi denominato dilettanti, la categoria Over 35 e il calcio a 5. Parallelamente vennero unificati il settore arbitrale e la commissione dirigenti, creando un sistema organizzativo comune.
