@@ -2,6 +2,12 @@
 
 Elemento stabile della mediana, si distingue per equilibrio, affidabilità in fase di possesso e capacità di svolgere entrambe le fasi di gioco con ordine e continuità.
 
+---
+
+<img width="133" height="133" alt="image" src="https://github.com/user-attachments/assets/f43d29a9-c54c-4318-ab3d-cfd6664b5a4e" />
+
+---
+
 | Federico Carli |
 |:--:|
 | 🇮🇹 Italia |
