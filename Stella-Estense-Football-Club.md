@@ -4,6 +4,11 @@ Fondato il 1 gennaio 2025 da [[Francesco Scaramelli]], [[Tommaso Curti]] e [[Nic
 
 ---
 
+<img width="214" height="218" alt="image" src="https://github.com/user-attachments/assets/cf4f226d-24ac-4c1a-9393-9fbdd5164ef8" />
+
+
+---
+
 ## Storia
 
 La Stella Estense nasce all’inizio del 2025 in seguito alla dissoluzione della formazione Juniores Under-19 del CUS Ferrara Calcio. Molti giovani atleti, rimasti senza una realtà sportiva di riferimento, decidono di non disperdersi e di fondare una nuova squadra autonoma.
