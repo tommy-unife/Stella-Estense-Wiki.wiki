@@ -1,6 +1,12 @@
 **Sergio Pasti** (Bentivoglio, 19 aprile 2006) è un calciatore italiano, difensore della [[Stella Estense Football Club]], società calcistica amatoriale con sede a Ferrara.  
 Si distingue per grinta, tenacia e generosità in fase difensiva nel [[Campionato di Calcio a 7]] della [[Superlega Calcio Ferrara]].
 
+---
+
+<img width="133" height="133" alt="image" src="https://github.com/user-attachments/assets/dda83759-fbd2-4f9f-bf50-6b441bdf04f4" />
+
+---
+
 | Sergio Pasti |
 |:--:|
 | 🇮🇹 Italia |
