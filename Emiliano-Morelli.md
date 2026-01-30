@@ -4,6 +4,11 @@ Figura centrale del progetto sportivo, ricopre il doppio ruolo di allenatore-gio
 
 ---
 
+<img width="158" height="158" alt="image" src="https://github.com/user-attachments/assets/97f1abb2-4402-48bd-bd14-7698eded4208" />
+
+
+---
+
 ## Biografia
 
 Nato a Ferrara il 4 luglio 2006, Emiliano Morelli cresce nel contesto calcistico cittadino, avvicinandosi al calcio fin da giovane.
