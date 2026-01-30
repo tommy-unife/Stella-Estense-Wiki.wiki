@@ -1,5 +1,3 @@
-# Nathan Brocart
-
 **Nathan Brocart** (Bonheiden, 21 ottobre 2005) è un calciatore belga, difensore della Stella Estense Football Club, società calcistica amatoriale con sede a Ferrara.  
 Rappresenta una delle presenze internazionali della rosa e si distingue per struttura fisica, potenza nei duelli e affidabilità nel reparto arretrato.
 
@@ -7,29 +5,27 @@ Rappresenta una delle presenze internazionali della rosa e si distingue per stru
 
 ## Biografia
 
-Nato a Bonheiden, Belgio, il 21 ottobre 2005, cresce in un contesto dove il calcio riveste un ruolo centrale.  
-Fin da giovane sviluppa predisposizione per il ruolo difensivo, grazie a forza fisica, senso della posizione e mentalità competitiva.  
-Successivamente si trasferisce in Italia per motivi sportivi e di studio, iniziando l’esperienza nel calcio amatoriale ferrarese.
+Nato a Bonheiden, in Belgio, il 21 ottobre 2005, Nathan Brocart cresce in un contesto sportivo dove il calcio riveste un ruolo centrale.
+Fin da giovane sviluppa una predisposizione naturale per il ruolo difensivo, grazie a forza fisica, senso della posizione e mentalità competitiva. Successivamente si trasferisce in Italia per motivi di studio e sportivi, iniziando la propria esperienza nel calcio amatoriale ferrarese.
 
 ---
 
 ## Carriera
 
 ### Formazione
-Muove i primi passi in Belgio, acquisendo basi atletiche e tattiche tipiche del calcio nord-europeo, caratterizzato da intensità e disciplina. Si distingue per solidità difensiva e capacità di adattamento.
+Brocart muove i primi passi calcistici in Belgio, dove acquisisce basi atletiche e tattiche tipiche del calcio nord-europeo, caratterizzato da intensità e disciplina. Durante il percorso di crescita si mette in evidenza per solidità difensiva e capacità di adattarsi a contesti di gioco differenti.
 
 ### Stella Estense
-Approda alla Stella Estense F.C., impiegato come difensore centrale o laterale nel campionato di Calcio a 7, con compiti di marcatura e copertura.  
-La sua presenza porta esperienza, fisicità e mentalità competitiva al reparto difensivo.
+Approda alla Stella Estense F.C., entrando a far parte del progetto sportivo del club ferrarese.
+Nel campionato di Calcio a 7 della Superlega Calcio Ferrara, viene impiegato come difensore centrale o laterale, con compiti di marcatura e copertura. La sua presenza internazionale arricchisce la rosa, portando esperienza, fisicità e mentalità competitiva nel reparto difensivo.
 
 ---
 
 ## Caratteristiche tecniche
 Brocart è un difensore strutturato fisicamente, potente nei contrasti,efficace nei duelli aerei e a terra. Disciplinato tatticamente e dotato di buona lettura difensiva, predilige la solidità e la sicurezza negli interventi.
 
-
 ---
 
 ## Presenze e rendimento
 
-Contribuisce alla stabilità difensiva della squadra, risultando una risorsa importante nel campionato di Calcio a 7.
+Con la Stella Estense contribuisce alla stabilità della fase difensiva della squadra, risultando una risorsa importante nel campionato di Calcio a 7.
