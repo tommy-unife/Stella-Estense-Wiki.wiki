@@ -4,7 +4,8 @@
 
 Giocatore duttile e affidabile, si distingue per intelligenza tattica, ordine in campo e capacità di adattarsi a più ruoli, risultando una pedina importante nell’equilibrio della squadra.
 
-| ![Andrea Campagnoli](https://linkfoto.jpg) |
+| 
+![20250709_132519](https://github.com/user-attachments/assets/543c24e9-993d-4236-aa6f-e7db10073faf)|
 |:--:|
 | **Andrea Campagnoli** |
 | 🇮🇹 Italia |
