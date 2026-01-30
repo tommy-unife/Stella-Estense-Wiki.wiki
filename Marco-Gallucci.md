@@ -27,11 +27,10 @@ Si avvicina al calcio fin da bambino, mostrando predisposizione per il ruolo dif
 ## Carriera
 
 ### Settori giovanili
-Si forma nei settori giovanili del CUS Ferrara, sviluppando basi tecniche e tattiche da difensore. Successivamente veste la maglia del Dribbling, maturando esperienza e affinando uno stile di gioco basato sull’intensità.
-
+Gallucci si forma nei settori giovanili del CUS Ferrara, dove sviluppa le basi tecniche e tattiche del ruolo di difensore. Successivamente veste anche la maglia del Dribbling, maturando esperienza in contesti differenti e affinando il proprio stile di gioco improntato sull’intensità. Durante la crescita si mette in evidenza per grinta, aggressività controllata e capacità di adattarsi a più ruoli difensivi.
 ### Stella Estense
-Approda alla Stella Estense F.C., dove viene utilizzato nel reparto difensivo, con compiti di marcatura e copertura.  
-La sua fisicità e rapidità negli interventi lo rendono particolarmente utile contro squadre dal gioco diretto e verticale.
+Approda poi alla Stella Estense F.C., entrando nel progetto sportivo del club ferrarese.
+Nel campionato di Calcio a 7 della Superlega Calcio Ferrara viene utilizzato prevalentemente nel reparto arretrato, con compiti di marcatura e copertura. La sua fisicità e la rapidità negli interventi lo rendono particolarmente utile contro squadre dal gioco diretto e verticale, diventando una risorsa importante nella struttura difensiva della squadra.
 
 ---
 
