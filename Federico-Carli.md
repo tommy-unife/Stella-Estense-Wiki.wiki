@@ -4,6 +4,20 @@
 
 Elemento stabile della mediana, si distingue per equilibrio, affidabilità in fase di possesso e capacità di svolgere entrambe le fasi di gioco con ordine e continuità.
 
+| Federico Carli |
+|:--:|
+| 🇮🇹 Italia |
+| **Nascita** |
+| 26 maggio 2006, Ferrara |
+| **Ruolo** |
+| Centrocampista |
+| **Squadra** |
+| [[Stella Estense Football Club]] |
+| **Altezza** |
+| 170 cm |
+| **Peso** |
+| 60 kg |
+
 ---
 
 ## Biografia
