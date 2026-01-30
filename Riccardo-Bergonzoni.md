@@ -1,6 +1,12 @@
 **Riccardo Bergonzoni** (Bologna, 6 agosto 2006) è un calciatore italiano, attaccante della [[Stella Estense Football Club]], società calcistica amatoriale con sede a Ferrara.  
 Si distingue per potenza fisica, capacità di proteggere il pallone e presenza offensiva nel [[campionato di Calcio a 7]] della [[Superlega Calcio Ferrara]].
 
+---
+
+<img width="133" height="133" alt="image" src="https://github.com/user-attachments/assets/b247a80e-446c-4732-a48c-7ab36f157a75" />
+
+---
+
 | Riccardo Bergonzoni |
 |:--:|
 | 🇮🇹 Italia |
