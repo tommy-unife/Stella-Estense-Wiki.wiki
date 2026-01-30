@@ -1,5 +1,3 @@
-# Campo Comunale Fulgor
-
 Il **Campo Comunale Fulgor** è un impianto sportivo di calcio situato in Piazzale San Giovanni 33/a, nella città di Ferrara (Emilia-Romagna), utilizzato per attività amatoriali, allenamenti e competizioni locali.
 
 L’impianto è gestito dall’A.S.D. Ludovico, in convenzione secondo le informazioni ufficiali del Comune di Ferrara.
@@ -21,7 +19,7 @@ Il Campo Fulgor comprende un campo di calcio dalle dimensioni regolari di 105 ×
 
 Oltre alle partite amatoriali, il Campo Fulgor ospita attività ricreative e iniziative sportive, tornei e campi estivi organizzati dall’A.S.D. Ludovico, con un’attenzione particolare alla promozione della pratica sportiva nella comunità ferrarese.
 
-L’impianto ospita inoltre le partite dei campionati di Serie A e Serie B di calcio a 7 della Superlega Calcio Ferrara.
+L’impianto ospita inoltre le partite di Serie A e Serie B del [[campionato di calcio a 7]] della [[Superlega Calcio Ferrara]].
 
 ---
 
