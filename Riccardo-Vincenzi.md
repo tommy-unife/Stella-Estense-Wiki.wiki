@@ -26,10 +26,11 @@ Nato a Piacenza l’8 marzo 2006, cresce a Ferrara, avvicinandosi al calcio fin 
 ## Carriera
 
 ### Settori giovanili
-Si forma nel CUS Ferrara, sviluppando tecnica individuale, controllo palla e attacco alla profondità. Successivamente veste la maglia del Frutteti, maturando esperienza competitiva e ampliando il bagaglio tattico.
+Vincenzi si forma calcisticamente nel CUS Ferrara, dove sviluppa tecnica individuale, controllo palla e capacità di attacco alla profondità. Successivamente veste la maglia del Frutteti, maturando esperienza in contesti competitivi e ampliando il proprio bagaglio tattico. Durante la crescita si mette in evidenza per accelerazione e imprevedibilità.
 
 ### Stella Estense
-Approda alla Stella Estense F.C., dove viene utilizzato come attaccante esterno o seconda punta, con compiti di strappo, dribbling e finalizzazione. La sua velocità permette di sfruttare transizioni rapide e spazi aperti.
+Approda alla Stella Estense F.C., entrando nel progetto sportivo del club ferrarese.
+Nel campionato di Calcio a 7 della Superlega Ferrara viene utilizzato come attaccante esterno o seconda punta, con compiti di strappo, dribbling e finalizzazione. La sua velocità permette alla squadra di sfruttare transizioni rapide e situazioni di campo aperto.
 
 ---
 
