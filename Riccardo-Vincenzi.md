@@ -43,4 +43,4 @@ Può essere impiegato come seconda punta, esterno offensivo o attaccante di movi
 
 ## Presenze e rendimento
 
-Contribuisce alla manovra offensiva con velocità, assist e finalizzazioni nel campionato di Calcio a 7.
+Con la Stella Estense contribuisce alla manovra offensiva con velocità, assist e finalizzazioni nel campionato di Calcio a 7.
