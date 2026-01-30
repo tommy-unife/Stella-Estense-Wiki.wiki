@@ -1,4 +1,4 @@
-**Nathan Brocart** (Bonheiden, 21 ottobre 2005) è un calciatore belga, difensore della Stella Estense Football Club, società calcistica amatoriale con sede a Ferrara.  
+**Nathan Brocart** (Bonheiden, 21 ottobre 2005) è un calciatore belga, difensore della [[Stella Estense Football Club]], società calcistica amatoriale con sede a Ferrara.  
 Rappresenta una delle presenze internazionali della rosa e si distingue per struttura fisica, potenza nei duelli e affidabilità nel reparto arretrato.
 
 ---
@@ -37,7 +37,7 @@ Brocart muove i primi passi calcistici in Belgio, dove acquisisce basi atletiche
 
 ### Stella Estense
 Approda alla Stella Estense F.C., entrando a far parte del progetto sportivo del club ferrarese.
-Nel campionato di Calcio a 7 della Superlega Calcio Ferrara, viene impiegato come difensore centrale o laterale, con compiti di marcatura e copertura. La sua presenza internazionale arricchisce la rosa, portando esperienza, fisicità e mentalità competitiva nel reparto difensivo.
+Nel [[campionato di Calcio a 7]] della [[Superlega Calcio Ferrara]], viene impiegato come difensore centrale o laterale, con compiti di marcatura e copertura. La sua presenza internazionale arricchisce la rosa, portando esperienza, fisicità e mentalità competitiva nel reparto difensivo.
 
 ---
 
