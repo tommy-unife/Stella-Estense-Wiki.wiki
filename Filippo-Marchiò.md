@@ -4,6 +4,20 @@
 
 Centrocampista tecnico e ordinato, si distingue per visione di gioco e capacità di gestire il possesso, risultando un elemento utile nella costruzione della manovra offensiva.
 
+| Filippo Marchiò |
+|:--:|
+| 🇮🇹 Italia |
+| **Nascita** |
+| 19 gennaio 2007, Roma |
+| **Ruolo** |
+| Centrocampista |
+| **Squadra** |
+| [[Stella Estense Football Club]] |
+| **Altezza** |
+| 182 cm |
+| **Peso** |
+| 70 kg |
+
 ---
 
 ## Biografia
