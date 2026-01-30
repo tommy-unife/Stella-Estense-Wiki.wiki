@@ -4,25 +4,19 @@
 
 Giocatore duttile e affidabile, si distingue per intelligenza tattica, ordine in campo e capacità di adattarsi a più ruoli, risultando una pedina importante nell’equilibrio della squadra.
 
+| Andrea Campagnoli |
 |:--:|
-| **Andrea Campagnoli** |
 | 🇮🇹 Italia |
-| |
 | **Nascita** |
-| 30 dicembre 2006 |
-| Ferrara |
-| |
+| 30 dicembre 2006, Ferrara |
 | **Ruolo** |
 | Centrocampista |
-| |
 | **Squadra** |
 | [[Stella Estense Football Club]] |
-| |
 | **Altezza** |
-| 175 cm |
-| |
+| 182 cm |
 | **Peso** |
-| 68 kg |
+| 70 kg |
 
 
 ---
