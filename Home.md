@@ -1,4 +1,5 @@
-# ⭐ Stella Estense Football Club Official Wiki <img width="214" height="218" alt="image" src="https://github.com/user-attachments/assets/06395b24-e095-489a-b512-f7c20d23a21c" />
+# ⭐ Stella Estense Football Club Official Wiki
+<img width="214" height="218" alt="image" src="https://github.com/user-attachments/assets/06395b24-e095-489a-b512-f7c20d23a21c" />
 
 ---
 
