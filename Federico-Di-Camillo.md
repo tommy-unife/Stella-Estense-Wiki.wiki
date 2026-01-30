@@ -4,7 +4,7 @@ Tra i profili più giovani della rosa, si distingue per velocità, attenzione in
 
 ---
 
-<img width="133" height="133" alt="image" src="https://github.com/user-attachments/assets/bd7bb316-6141-4ec2-a036-edc8fd41e5a6" />
+<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/bd7bb316-6141-4ec2-a036-edc8fd41e5a6" />
 
 ---
 
