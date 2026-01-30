@@ -2,6 +2,12 @@
 
 Tra i profili più giovani della rosa, si distingue per velocità, attenzione in marcatura e buon senso della posizione, caratteristiche che ne fanno un elemento affidabile nel reparto arretrato.
 
+---
+
+<img width="133" height="133" alt="image" src="https://github.com/user-attachments/assets/bd7bb316-6141-4ec2-a036-edc8fd41e5a6" />
+
+---
+
 | Federico Di Camillo |
 |:--:|
 | 🇮🇹 Italia |
