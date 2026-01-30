@@ -2,6 +2,12 @@
 
 Difensore moderno e tecnico, si distingue per agilità, velocità e capacità di partecipare alla costruzione del gioco, risultando efficace sia in fase difensiva sia nell’impostazione.
 
+---
+
+<img width="133" height="133" alt="image" src="https://github.com/user-attachments/assets/eab053ef-bbb6-400d-b9da-ab32433702a8" />
+
+---
+
 | Andrea Malaguti |
 |:--:|
 | 🇮🇹 Italia |
