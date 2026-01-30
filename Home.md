@@ -31,7 +31,6 @@ Scopri i giocatori che compongono la Stella Estense:
 - [[Andrea Campagnoli]]
 - [[Andrea Guberti]]
 - [[Andrea Malaguti]]
-- [[Emiliano Morelli]]
 - [[Federico Carli]]
 - [[Federico Di Camillo]]
 - [[Filippo Marchiò]]
@@ -58,8 +57,8 @@ Scopri i giocatori che compongono la Stella Estense:
 
 ## 🏟 Impianti Sportivi
 
-- [[Campo Fulgor]]
-- [[Campo Arginone]]
+- [[Campo Comunale Fulgor]]
+- [[Centro Sportivo Arginone]]
 - [[Centro Sportivo G.B. Fabbri]]
 
 ---
