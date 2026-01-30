@@ -4,6 +4,10 @@ Il **Centro Sportivo G.B. Fabbri** è un complesso sportivo situato in Via Coppa
 
 ---
 
+<img width="280" height="138" alt="image" src="https://github.com/user-attachments/assets/5bdd331a-f19a-4cd1-8e7e-f3e91e9adf1f" />
+
+---
+
 ## Descrizione e struttura
 
 Il centro sportivo prende il nome da Giovan Battista “G.B.” Fabbri, storico personaggio legato al calcio ferrarese, ed è stato inaugurato come impianto di riferimento per l’attività calcistica giovanile e dilettantistica.
