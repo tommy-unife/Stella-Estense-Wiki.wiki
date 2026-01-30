@@ -3,7 +3,7 @@ Si distingue per dribbling, velocità e pericolosità negli spazi aperti nel cam
 
 ---
 
-<img width="133" height="133" alt="image" src="https://github.com/user-attachments/assets/b8282512-eb18-4eed-90b3-ff164813dea0" />
+<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b8282512-eb18-4eed-90b3-ff164813dea0" />
 
 ---
 
