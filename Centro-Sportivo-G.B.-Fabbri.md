@@ -1,5 +1,3 @@
-# Centro Sportivo G.B. Fabbri
-
 Il **Centro Sportivo G.B. Fabbri** è un complesso sportivo situato in Via Copparo 142 a Ferrara (Emilia-Romagna), noto per essere uno dei principali poli di attività sportiva della città.
 
 ---
