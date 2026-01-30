@@ -6,6 +6,11 @@ L’impianto è gestito dall’A.S.D. Ludovico, in convenzione secondo le inform
 
 ---
 
+<img width="230" height="58" alt="image" src="https://github.com/user-attachments/assets/ddfef2f1-e3ec-4a76-bc68-f88dea842808" />
+
+
+---
+
 ## Struttura
 Il Campo Fulgor comprende un campo di calcio dalle dimensioni regolari di 105 × 50 metri, un precampo per allenamenti e attività preparatorie e spogliatoi e locali di servizio a supporto dell’attività sportiva. L’impianto è dotato di un defibrillatore per l’assistenza sanitaria di base.
 
