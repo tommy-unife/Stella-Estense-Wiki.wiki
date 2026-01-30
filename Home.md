@@ -1,5 +1,8 @@
 # ⭐ Stella Estense Football Club Official Wiki
 
+<img width="914" height="918" alt="image" src="https://github.com/user-attachments/assets/06395b24-e095-489a-b512-f7c20d23a21c" />
+
+
 Benvenuti nella **Wiki ufficiale della Stella Estense Football Club**, società calcistica amatoriale con sede a **Ferrara**, fondata il **1 gennaio 2025** da **Francesco Scaramelli, Tommaso Curti e Nicola Poletti**.
 
 Questa enciclopedia nasce con l’obiettivo di raccontare non solo una squadra, ma un **progetto sportivo, culturale e sociale**, che unisce calcio, tifo, comunicazione e territorio.
