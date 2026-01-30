@@ -1,6 +1,6 @@
 # Campionato di Calcio a 7 – Superlega Calcio Ferrara
 
-Il **Campionato di Calcio a 7 della Superlega Calcio Ferrara** è una competizione calcistica amatoriale organizzata dalla Superlega Calcio Ferrara, che coinvolge squadre della città di Ferrara e della provincia.  
+Il **Campionato di Calcio a 7** della [[Superlega Calcio Ferrara]] è una competizione calcistica amatoriale organizzata dalla Superlega Calcio Ferrara, che coinvolge squadre della città di Ferrara e della provincia.  
 Nato come progetto giovane all’interno della Superlega, il torneo ha conosciuto una crescita rapida negli ultimi anni, diventando una delle realtà più dinamiche del movimento calcistico amatoriale ferrarese.
 
 Il calcio a 7 è stato introdotto circa tre stagioni fa per offrire un’alternativa più flessibile al calcio a 11 e al calcio a 5. Partito con poche società, il campionato ha registrato un incremento costante, coinvolgendo numerose squadre suddivise in più categorie.
@@ -63,7 +63,7 @@ Le vincenti si affrontano in uno spareggio finale per determinare la seconda pro
 - Polisportiva Francolino  
 - Pontegradella F.C.  
 - Realdamar  
-- Stella Estense F.C.  
+- [[Stella Estense Football Club]]  
 - Circolo Buontemponi  
 
 ---
@@ -71,10 +71,10 @@ Le vincenti si affrontano in uno spareggio finale per determinare la seconda pro
 ## Impianti di gioco
 
 Le partite si disputano su diversi impianti sportivi del territorio:  
-- Campo Fulgor – Piazzale San Giovanni 33/A, Ferrara  
-- Centro Sportivo G.B. Fabbri – Via Copparo 142, Ferrara  
-- Campo di Voghenza – Via Ludovico Ariosto, Voghenza  
-- Campo Arginone – Via Domenico Rambaldi 56, Ferrara  
+- [[Campo Fulgor]] – Piazzale San Giovanni 33/A, Ferrara  
+- [[Centro Sportivo G.B. Fabbri]] – Via Copparo 142, Ferrara  
+- [[Campo di Voghenza]] – Via Ludovico Ariosto, Voghenza  
+- [[Campo Arginone]] – Via Domenico Rambaldi 56, Ferrara  
 
 Questi impianti rappresentano i principali punti di riferimento per lo svolgimento delle gare e delle attività della Superlega.
 
