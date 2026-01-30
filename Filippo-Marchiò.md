@@ -2,6 +2,12 @@
 
 Centrocampista tecnico e ordinato, si distingue per visione di gioco e capacità di gestire il possesso, risultando un elemento utile nella costruzione della manovra offensiva.
 
+---
+
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/95b10e69-19cd-4731-ac4a-79558b2fb082" />
+
+---
+
 | Filippo Marchiò |
 |:--:|
 | 🇮🇹 Italia |
