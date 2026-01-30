@@ -26,7 +26,8 @@ Nato a Bologna il 6 agosto 2006, cresce a Ferrara, avvicinandosi al calcio in gi
 ## Carriera
 
 ### Settori giovanili
-Si forma nel CUS Ferrara, sviluppando basi tecniche e tattiche del ruolo offensivo. Successivamente veste la maglia dell’Olimpia Quartesana, maturando esperienza in contesti competitivi e affinando il gioco spalle alla porta.
+Bergonzoni si forma nel CUS Ferrara, dove sviluppa le basi tecniche e tattiche del ruolo offensivo.
+Successivamente veste la maglia dell’Olimpia Quartesana, maturando esperienza in contesti competitivi e affinando il proprio gioco spalle alla porta. Durante la crescita viene apprezzato per la capacità di fare reparto da solo.
 
 ### Stella Estense
 Approda alla Stella Estense F.C., entrando nel progetto sportivo del club ferrarese.
