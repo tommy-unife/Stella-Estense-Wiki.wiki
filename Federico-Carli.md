@@ -4,7 +4,7 @@ Elemento stabile della mediana, si distingue per equilibrio, affidabilità in fa
 
 ---
 
-<img width="133" height="133" alt="image" src="https://github.com/user-attachments/assets/f43d29a9-c54c-4318-ab3d-cfd6664b5a4e" />
+<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/f43d29a9-c54c-4318-ab3d-cfd6664b5a4e" />
 
 ---
 
