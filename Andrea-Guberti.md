@@ -4,7 +4,7 @@ Giocatore giovane e dinamico, rappresenta uno dei profili emergenti della rosa, 
 
 ---
 
-<img width="133" height="133" alt="image" src="https://github.com/user-attachments/assets/f8df62f1-e911-494f-be36-bfa53e92fabd" />
+<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/f8df62f1-e911-494f-be36-bfa53e92fabd" />
 
 ---
 
