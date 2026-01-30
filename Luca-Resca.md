@@ -1,5 +1,3 @@
-# Luca Resca
-
 **Luca Resca** (Ferrara, 10 luglio 2006) è un calciatore italiano, difensore della [[Stella Estense Football Club]], società calcistica amatoriale con sede a Ferrara.  
 Elemento solido del reparto arretrato, si distingue per affidabilità, attenzione nella marcatura e continuità di rendimento, risultando una presenza costante nella linea difensiva della squadra.
 
