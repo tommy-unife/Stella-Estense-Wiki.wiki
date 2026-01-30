@@ -1,6 +1,6 @@
 # Coppa Cempion Lig – Superlega Ferrara
 
-La **Coppa Cempion Lig** è una competizione a eliminazione diretta organizzata all’interno del campionato di Calcio a 7 della Superlega Calcio Ferrara.  
+La **Coppa Cempion Lig** è una competizione a eliminazione diretta organizzata all’interno del [[Campionato di Calcio a 7]] della [[Superlega Calcio Ferrara]].  
 Il torneo affianca il campionato regolare e rappresenta un’ulteriore opportunità competitiva per le squadre partecipanti, culminando con l’accesso agli eventi conclusivi disputati allo Stadio Paolo Mazza di Ferrara.
 
 ---
@@ -32,7 +32,7 @@ Il ripescaggio delle sei migliori squadre sconfitte viene stabilito secondo i se
 
 1. Los Tiburones  
 2. Polisportiva Francolino  
-3. Stella Estense F.C.  
+3. [[Stella Estense F.C.]]  
 4. Polisportiva Coronella  
 5. Micky Mouse  
 6. F.C. Rusteze  
