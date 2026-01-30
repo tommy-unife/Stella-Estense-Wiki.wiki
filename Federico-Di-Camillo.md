@@ -1,5 +1,3 @@
-# Federico Di Camillo
-
 **Federico Di Camillo** (Ferrara, 16 novembre 2007) è un calciatore italiano, difensore della [[Stella Estense Football Club]], società calcistica amatoriale con sede a Ferrara.
 
 Tra i profili più giovani della rosa, si distingue per velocità, attenzione in marcatura e buon senso della posizione, caratteristiche che ne fanno un elemento affidabile nel reparto arretrato.
