@@ -1,5 +1,3 @@
-# Campionato di Calcio a 7 – Superlega Calcio Ferrara
-
 Il **Campionato di Calcio a 7** della [[Superlega Calcio Ferrara]] è una competizione calcistica amatoriale organizzata dalla Superlega Calcio Ferrara, che coinvolge squadre della città di Ferrara e della provincia.  
 Nato come progetto giovane all’interno della Superlega, il torneo ha conosciuto una crescita rapida negli ultimi anni, diventando una delle realtà più dinamiche del movimento calcistico amatoriale ferrarese.
 
