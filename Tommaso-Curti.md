@@ -1,9 +1,9 @@
 **Tommaso Curti** (Trecenta, 1º febbraio 2006) è un dirigente sportivo, ex calciatore, artista e autore italiano, attuale Vicepresidente della [[Stella Estense Football Club]].  
 Parallelamente all’attività sportiva porta avanti un percorso artistico con lo pseudonimo di **Red destRouge**, pubblicando brani musicali dal 2018.
+
 ---
 
-<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/13fe1273-69f8-4c68-982c-68e0d5e5df77" />
-
+<img width="188" height="188" alt="image" src="https://github.com/user-attachments/assets/13fe1273-69f8-4c68-982c-68e0d5e5df77" />
 
 ---
 
