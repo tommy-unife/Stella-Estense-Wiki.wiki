@@ -4,7 +4,7 @@ Il **Centro Sportivo G.B. Fabbri** è un complesso sportivo situato in Via Coppa
 
 ---
 
-<img width="280" height="138" alt="image" src="https://github.com/user-attachments/assets/5bdd331a-f19a-4cd1-8e7e-f3e91e9adf1f" />
+<img width="280" height="178" alt="image" src="https://github.com/user-attachments/assets/5bdd331a-f19a-4cd1-8e7e-f3e91e9adf1f" />
 
 ---
 
@@ -19,7 +19,7 @@ L’impianto comprende due campi in erba naturale, due campi in erba sintetica, 
 ## Utilizzo sportivo
 
 Il Centro Sportivo G.B. Fabbri è utilizzato principalmente per allenamenti e partite delle squadre giovanili e dei settori inferiori di società calcistiche della zona ed attività sportive di club organizzati, inclusi eventi amatoriali e tornei locali. 
-L’impianto è anche sede di eventi sportivi e tornei, compresi quelli con finalità benefiche organizzati in collaborazione con enti locali come MSP Italia. Dal 2025 ospita le partite dei campionati di Serie A e B di calcio a 7 della Superlega Calcio Ferrara.
+L’impianto è anche sede di eventi sportivi e tornei, compresi quelli con finalità benefiche organizzati in collaborazione con enti locali come MSP Italia. Dal 2025 ospita le partite di Serie A e B del [[campionato di calcio a 7]] della [[Superlega Calcio Ferrara]].
 ---
 
 ## Rapporti istituzionali
