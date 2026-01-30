@@ -4,7 +4,7 @@ Difensore moderno e tecnico, si distingue per agilità, velocità e capacità di
 
 ---
 
-<img width="133" height="133" alt="image" src="https://github.com/user-attachments/assets/eab053ef-bbb6-400d-b9da-ab32433702a8" />
+<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/eab053ef-bbb6-400d-b9da-ab32433702a8" />
 
 ---
 
