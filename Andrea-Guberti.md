@@ -1,5 +1,3 @@
-# Andrea Guberti
-
 **Andrea Guberti** (Ferrara, 24 aprile 2007) è un calciatore italiano, impiegabile come difensore o centrocampista, in forza alla [[Stella Estense Football Club]], società calcistica amatoriale con sede a Ferrara.
 
 Giocatore giovane e dinamico, rappresenta uno dei profili emergenti della rosa, distinguendosi per intensità, spirito combattivo e predisposizione al lavoro difensivo.
