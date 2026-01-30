@@ -1,6 +1,12 @@
 **Marco Gallucci** (Roma, 2 marzo 2006) è un calciatore italiano, difensore della [[Stella Estense Football Club]], società calcistica amatoriale con sede a Ferrara.  
 Si distingue per fisicità, rapidità e aggressività positiva, risultando efficace nei duelli e nel calcio ad alta intensità tipico del [[Campionato di Calcio a 7]] della [[Superlega Calcio Ferrara]].
 
+---
+
+![Immagine WhatsApp 2025-11-24 ore 12 37 16_ed7d8f99](https://github.com/user-attachments/assets/8fff7eae-ddf3-4b58-88af-b5b130a1e307)
+
+---
+
 | Marco Gallucci |
 |:--:|
 | 🇮🇹 Italia |
