@@ -45,7 +45,7 @@ Scopri i giocatori che compongono la Stella Estense:
 ## 🏆 Competizioni
 
 - [[Superlega Calcio Ferrara]]
-- [[Campionato di Calcio a 7 Superlega]]
+- [[Campionato di Calcio a 7]]
 - [[Coppa Cempion Lig]]
 
 ---
