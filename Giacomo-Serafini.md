@@ -4,6 +4,20 @@
 
 Attaccante tecnico e mobile, si distingue per capacità di inserimento, movimento senza palla e predisposizione al gol, risultando una risorsa importante nel reparto offensivo.
 
+| Giacomo Serafini |
+|:--:|
+| 🇮🇹 Italia |
+| **Nascita** |
+| 27 novembre 2006, Pavullo nel Frignano |
+| **Ruolo** |
+| Attaccante |
+| **Squadra** |
+| [[Stella Estense Football Club]] |
+| **Altezza** |
+| 182 cm |
+| **Peso** |
+| 70 kg |
+
 ---
 
 ## Biografia
