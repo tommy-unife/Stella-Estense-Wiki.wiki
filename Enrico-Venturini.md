@@ -1,5 +1,6 @@
 **Enrico Venturini** è un dirigente sportivo italiano, attivo nel movimento di promozione sportiva dilettantistica nella provincia di Ferrara.  
 È noto soprattutto per il suo ruolo come presidente del Comitato provinciale del Centro Sportivo Italiano (CSI) di Ferrara e per il suo coinvolgimento nello sviluppo del progetto della [[Superlega Calcio Ferrara]], campionato amatoriale che unisce le discipline del calcio dilettantistico nel territorio ferrarese.
+---
 
 ![images](https://github.com/user-attachments/assets/c8a52ff3-f0c4-46b7-9792-16977d5fc542)
 
