@@ -3,7 +3,7 @@ Si distingue per potenza fisica, capacità di proteggere il pallone e presenza o
 
 ---
 
-<img width="133" height="133" alt="image" src="https://github.com/user-attachments/assets/b247a80e-446c-4732-a48c-7ab36f157a75" />
+<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/b247a80e-446c-4732-a48c-7ab36f157a75" />
 
 ---
 
