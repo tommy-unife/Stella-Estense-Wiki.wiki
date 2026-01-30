@@ -3,6 +3,26 @@ Rappresenta una delle presenze internazionali della rosa e si distingue per stru
 
 ---
 
+<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/37dba9f7-788a-4c52-9a49-a089bdb80f71" />
+
+---
+
+| Nathan Brocart |
+|:--:|
+| 🇧🇪 Belgio |
+| **Nascita** |
+| 21 ottobre 2005, Bonheiden |
+| **Ruolo** |
+| Difensore |
+| **Squadra** |
+| [[Stella Estense Football Club]] |
+| **Altezza** |
+| 195 cm |
+| **Peso** |
+| 80 kg |
+
+---
+
 ## Biografia
 
 Nato a Bonheiden, in Belgio, il 21 ottobre 2005, Nathan Brocart cresce in un contesto sportivo dove il calcio riveste un ruolo centrale.
