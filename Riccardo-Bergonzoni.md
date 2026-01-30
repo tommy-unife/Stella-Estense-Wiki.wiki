@@ -29,7 +29,8 @@ Nato a Bologna il 6 agosto 2006, cresce a Ferrara, avvicinandosi al calcio in gi
 Si forma nel CUS Ferrara, sviluppando basi tecniche e tattiche del ruolo offensivo. Successivamente veste la maglia dell’Olimpia Quartesana, maturando esperienza in contesti competitivi e affinando il gioco spalle alla porta.
 
 ### Stella Estense
-Approda alla Stella Estense F.C., dove viene impiegato come prima punta nel campionato di Calcio a 7 della Superlega Ferrara, con compiti di riferimento offensivo e finalizzazione.
+Approda alla Stella Estense F.C., entrando nel progetto sportivo del club ferrarese.
+Nel campionato di Calcio a 7 della Superlega Ferrara viene utilizzato come prima punta, con compiti di riferimento offensivo e finalizzazione. La sua presenza consente alla squadra di salire con il baricentro e di consolidare il possesso nella metà campo avversaria.
 
 ---
 
