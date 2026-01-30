@@ -9,6 +9,22 @@ Elemento solido del reparto arretrato, si distingue per affidabilità, attenzion
 
 ---
 
+| Luca Resca |
+|:--:|
+| 🇮🇹 Italia |
+| **Nascita** |
+| 10 luglio 2006, Ferrara |
+| **Ruolo** |
+| Difensore |
+| **Squadra** |
+| [[Stella Estense Football Club]] |
+| **Altezza** |
+| 172 cm |
+| **Peso** |
+| 62 kg |
+
+---
+
 ## Biografia
 Nato a Ferrara il 10 luglio 2006, Luca Resca cresce nel contesto calcistico cittadino e si avvicina al calcio in giovane età.
 Mostra presto predisposizione per il ruolo difensivo, sviluppando concentrazione, spirito di sacrificio e senso della posizione. Parallelamente all’attività sportiva prosegue il proprio percorso di formazione nella provincia ferrarese.
