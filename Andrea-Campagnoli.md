@@ -6,6 +6,7 @@ Giocatore duttile e affidabile, si distingue per intelligenza tattica, ordine in
 
 <img width="133" height="133" alt="image" src="https://github.com/user-attachments/assets/ac842fe4-8616-42a3-9bf4-df11e803b904" />
 
+|
 
 | Andrea Campagnoli |
 |:--:|
