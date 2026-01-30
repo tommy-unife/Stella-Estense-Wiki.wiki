@@ -6,7 +6,7 @@ L’impianto è gestito dall’A.S.D. Ludovico, in convenzione secondo le inform
 
 ---
 
-<img width="230" height="58" alt="image" src="https://github.com/user-attachments/assets/ddfef2f1-e3ec-4a76-bc68-f88dea842808" />
+<img width="230" height="158" alt="image" src="https://github.com/user-attachments/assets/ddfef2f1-e3ec-4a76-bc68-f88dea842808" />
 
 
 ---
