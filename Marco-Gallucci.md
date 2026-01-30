@@ -43,4 +43,4 @@ Gallucci è un difensore fisico e aggressivo, rapido sul breve e forte nei contr
 
 ## Presenze e rendimento
 
-Contribuisce alla solidità difensiva della squadra nel campionato di Calcio a 7.
+Contribuisce alla solidità difensiva della squadra nel [[campionato di Calcio a 7]].
