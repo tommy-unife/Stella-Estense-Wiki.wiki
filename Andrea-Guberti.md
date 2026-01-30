@@ -4,6 +4,20 @@
 
 Giocatore giovane e dinamico, rappresenta uno dei profili emergenti della rosa, distinguendosi per intensità, spirito combattivo e predisposizione al lavoro difensivo.
 
+| Andrea Guberti |
+|:--:|
+| 🇮🇹 Italia |
+| **Nascita** |
+| 24 aprile 2007, Ferrara |
+| **Ruolo** |
+| Difensore |
+| **Squadra** |
+| [[Stella Estense Football Club]] |
+| **Altezza** |
+| 182 cm |
+| **Peso** |
+| 70 kg |
+
 ---
 
 ## Biografia
